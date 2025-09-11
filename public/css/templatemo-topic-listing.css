@@ -481,7 +481,6 @@ strong {
   top: 8px;
 }
 
-
 /*---------------------------------------
   HERO
 -----------------------------------------*/
@@ -726,7 +725,7 @@ blockquote {
   TIMELINE
 -----------------------------------------*/
 .timeline-section {
-  background-image: url('../images/colleagues-working-cozy-office-medium-shot.jpg');
+  background-image: url('../images/full-shot-people-collecting-garbage .jpg');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;

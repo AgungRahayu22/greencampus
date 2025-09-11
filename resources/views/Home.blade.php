@@ -22,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
 
 
+
         <link href="css/templatemo-topic-listing.css" rel="stylesheet">
 <!--
 
@@ -74,14 +75,12 @@ https://templatemo.com/tm-590-topic-listing
                             <li class="nav-item">
                                 <a class="nav-link click-scroll" href="#section_5">Contact</a>
                             </li>
-
-                            
                         </ul>
 
                         <div class="d-none d-lg-block">
-                        <a href="#top" class="navbar-icon bi-person smoothscroll"
-                            data-bs-toggle="modal" data-bs-target="#loginModal"></a>
+                            <a href="{{ route('register') }}" class="navbar-icon bi-person smoothscroll"></a>
                         </div>
+
 
                     </div>
                 </div>
@@ -93,7 +92,7 @@ https://templatemo.com/tm-590-topic-listing
                     <div class="row">
 
                         <div class="col-lg-8 col-12 mx-auto">
-                            <h1 class="text-white text-center">Digital Go Green</h1>
+                            <h1 class="text-white text-center animated slideInDown">Digital Go Green</h1>
 
                             <h6 class="text-center">Platform for Green Learners</h6>
 
@@ -121,18 +120,18 @@ https://templatemo.com/tm-590-topic-listing
 
                         <div class="col-lg-4 col-12 mb-4 mb-lg-0">
                             <div class="custom-block bg-white shadow-lg">
-                                <a href="topics-detail.html">
                                     <div class="d-flex">
                                         <div>
-                                            <h5 class="mb-2">Web Design</h5>
+                                            <h5 class="mb-2">Green Campus</h5>
 
-                                            <p class="mb-0">When you search for free CSS templates, you will notice that TemplateMo is one of the best websites.</p>
+                                            <p class="mb-0">Platform digital untuk mendukung gerakan kampus hijau.
+                                                Bersama wujudkan lingkungan kampus yang bersih, ramah lingkungan, dan berkelanjutan.</p>
                                         </div>
 
                                         <span class="badge bg-design rounded-pill ms-auto">14</span>
                                     </div>
 
-                                    <img src="images/topics/undraw_Remote_design_team_re_urdx.png" class="custom-block-image img-fluid" alt="">
+                                    <img src="images/bg2green.png" class="custom-block-image img-fluid" alt="">
                                 </a>
                             </div>
                         </div>
@@ -140,13 +139,14 @@ https://templatemo.com/tm-590-topic-listing
                         <div class="col-lg-6 col-12">
                             <div class="custom-block custom-block-overlay">
                                 <div class="d-flex flex-column h-100">
-                                    <img src="images/businesswoman-using-tablet-analysis.jpg" class="custom-block-image img-fluid" alt="">
+                                    <img src="images/bggreen.jpg" class="custom-block-image img-fluid" alt="">
 
                                     <div class="custom-block-overlay-text d-flex">
                                         <div>
-                                            <h5 class="text-white mb-2">Finance</h5>
+                                            <h5 class="text-white mb-2">Recycle & Sustainability</h5>
 
-                                            <p class="text-white">Topic Listing Template includes homepage, listing page, detail page, and contact page. You can feel free to edit and adapt for your CMS requirements.</p>
+                                            <p class="text-white">Platform untuk mahasiswa dan civitas akademika yang ingin berkontribusi dalam menciptakan
+                                                kampus yang bersih, hijau, dan berkelanjutan.</p>
 
                                             <a href="topics-detail.html" class="btn custom-btn mt-2 mt-lg-3">Learn More</a>
                                         </div>
@@ -189,7 +189,7 @@ https://templatemo.com/tm-590-topic-listing
                     <div class="row">
 
                         <div class="col-12 text-center">
-                            <h2 class="mb-4">Browse Topics</h1>
+                            <h2 class="mb-4">latest News</h1>
                         </div>
 
                     </div>
@@ -199,23 +199,23 @@ https://templatemo.com/tm-590-topic-listing
                     <div class="row">
                         <ul class="nav nav-tabs" id="myTab" role="tablist">
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link active" id="design-tab" data-bs-toggle="tab" data-bs-target="#design-tab-pane" type="button" role="tab" aria-controls="design-tab-pane" aria-selected="true">Design</button>
+                                <button class="nav-link active" id="design-tab" data-bs-toggle="tab" data-bs-target="#design-tab-pane" type="button" role="tab" aria-controls="design-tab-pane" aria-selected="true">Lingkungan</button>
                             </li>
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link" id="marketing-tab" data-bs-toggle="tab" data-bs-target="#marketing-tab-pane" type="button" role="tab" aria-controls="marketing-tab-pane" aria-selected="false">Marketing</button>
+                                <button class="nav-link" id="marketing-tab" data-bs-toggle="tab" data-bs-target="#marketing-tab-pane" type="button" role="tab" aria-controls="marketing-tab-pane" aria-selected="false">Kampus</button>
                             </li>
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link" id="finance-tab" data-bs-toggle="tab" data-bs-target="#finance-tab-pane" type="button" role="tab" aria-controls="finance-tab-pane" aria-selected="false">Finance</button>
+                                <button class="nav-link" id="finance-tab" data-bs-toggle="tab" data-bs-target="#finance-tab-pane" type="button" role="tab" aria-controls="finance-tab-pane" aria-selected="false">Mahasiswa</button>
                             </li>
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link" id="music-tab" data-bs-toggle="tab" data-bs-target="#music-tab-pane" type="button" role="tab" aria-controls="music-tab-pane" aria-selected="false">Music</button>
+                                <button class="nav-link" id="music-tab" data-bs-toggle="tab" data-bs-target="#music-tab-pane" type="button" role="tab" aria-controls="music-tab-pane" aria-selected="false">Edukasi</button>
                             </li>
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link" id="education-tab" data-bs-toggle="tab" data-bs-target="#education-tab-pane" type="button" role="tab" aria-controls="education-tab-pane" aria-selected="false">Education</button>
+                                <button class="nav-link" id="education-tab" data-bs-toggle="tab" data-bs-target="#education-tab-pane" type="button" role="tab" aria-controls="education-tab-pane" aria-selected="false">Teknologi</button>
                             </li>
                         </ul>
                     </div>
@@ -233,9 +233,9 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Web Design</h5>
+                                                            <h5 class="mb-2">Penghijauan</h5>
 
-                                                            <p class="mb-0">Topic Listing Template based on Bootstrap 5</p>
+                                                            <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
 
                                                         <span class="badge bg-design rounded-pill ms-auto">14</span>
@@ -251,7 +251,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Graphic</h5>
+                                                            <h5 class="mb-2">Daur Ulang</h5>
 
                                                                 <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -269,7 +269,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Logo Design</h5>
+                                                            <h5 class="mb-2">Pengelolaan Sampah</h5>
 
                                                                 <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -291,7 +291,7 @@ https://templatemo.com/tm-590-topic-listing
                                                     <a href="topics-detail.html">
                                                         <div class="d-flex">
                                                             <div>
-                                                                <h5 class="mb-2">Advertising</h5>
+                                                                <h5 class="mb-2">Kegiatan kampus</h5>
 
                                                                 <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                             </div>
@@ -309,7 +309,7 @@ https://templatemo.com/tm-590-topic-listing
                                                     <a href="topics-detail.html">
                                                         <div class="d-flex">
                                                             <div>
-                                                                <h5 class="mb-2">Video Content</h5>
+                                                                <h5 class="mb-2">Event mahasiswa</h5>
 
                                                                 <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                             </div>
@@ -327,7 +327,7 @@ https://templatemo.com/tm-590-topic-listing
                                                     <a href="topics-detail.html">
                                                         <div class="d-flex">
                                                             <div>
-                                                                <h5 class="mb-2">Viral Tweet</h5>
+                                                                <h5 class="mb-2">Pengumuman resmi.</h5>
 
                                                                 <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                             </div>
@@ -348,7 +348,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Investment</h5>
+                                                            <h5 class="mb-2">Prestasi</h5>
 
                                                             <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -368,7 +368,7 @@ https://templatemo.com/tm-590-topic-listing
 
                                                     <div class="custom-block-overlay-text d-flex">
                                                         <div>
-                                                            <h5 class="text-white mb-2">Finance</h5>
+                                                            <h5 class="text-white mb-2">Komunitas peduli lingkungan.</h5>
 
                                                             <p class="text-white">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint animi necessitatibus aperiam repudiandae nam omnis</p>
 
@@ -412,7 +412,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Composing Song</h5>
+                                                            <h5 class="mb-2">Inovasi digital</h5>
 
                                                             <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -430,7 +430,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Online Music</h5>
+                                                            <h5 class="mb-2">Smart campus.</h5>
 
                                                             <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -448,7 +448,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Podcast</h5>
+                                                            <h5 class="mb-2">Website</h5>
 
                                                             <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -470,7 +470,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Graduation</h5>
+                                                            <h5 class="mb-2">Artikel pengetahuan</h5>
 
                                                             <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -488,7 +488,7 @@ https://templatemo.com/tm-590-topic-listing
                                                 <a href="topics-detail.html">
                                                     <div class="d-flex">
                                                         <div>
-                                                            <h5 class="mb-2">Educator</h5>
+                                                            <h5 class="mb-2">Tips ramah lingkungan</h5>
 
                                                             <p class="mb-0">Lorem Ipsum dolor sit amet consectetur</p>
                                                         </div>
@@ -558,13 +558,6 @@ https://templatemo.com/tm-590-topic-listing
                                 </ul>
                             </div>
                         </div>
-
-                        <div class="col-12 text-center mt-5">
-                            <p class="text-white">
-                                Want to learn more?
-                                <a href="#" class="btn custom-btn custom-border-btn ms-3">Check out Youtube</a>
-                            </p>
-                        </div>
                     </div>
                 </div>
             </section>
@@ -581,7 +574,7 @@ https://templatemo.com/tm-590-topic-listing
                         <div class="clearfix"></div>
 
                         <div class="col-lg-5 col-12">
-                            <img src="images/faq_graphic.jpg" class="img-fluid" alt="FAQs">
+                            <img src="images/undraw_questions_g2px.png" class="img-fluid" alt="FAQs">
                         </div>
 
                         <div class="col-lg-6 col-12 m-auto">
@@ -750,21 +743,13 @@ https://templatemo.com/tm-590-topic-listing
                     </div>
 
                     <div class="col-lg-3 col-md-4 col-12 mt-4 mt-lg-0 ms-auto">
-                        <div class="dropdown">
-                            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            English</button>
+                        <h6 class="site-footer-title mb-3">Created</h6>
+                        <p class="copyright-text mt-3">
+                            Copyright © 2025 Agung Rahayu. All rights reserved.
+                            <br><br>
+                            Design: <a rel="nofollow" href="https://templatemo.com" target="_blank">Agung Rahayu</a>
+                        </p>
 
-                            <ul class="dropdown-menu">
-                                <li><button class="dropdown-item" type="button">Thai</button></li>
-
-                                <li><button class="dropdown-item" type="button">Myanmar</button></li>
-
-                                <li><button class="dropdown-item" type="button">Arabic</button></li>
-                            </ul>
-                        </div>
-
-                        <p class="copyright-text mt-lg-5 mt-4">Copyright © 2048 Topic Listing Center. All rights reserved.
-                        <br><br>Design: <a rel="nofollow" href="https://templatemo.com" target="_blank">TemplateMo</a></p>
 
                     </div>
 
